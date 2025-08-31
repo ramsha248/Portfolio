@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramsha Zahid | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #032558;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; }
+    header p { font-size: 1.2rem; }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover { background: #031a3d; }
+
+    section {
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 { color: #041b3d; margin-bottom: 10px; }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      background: #05285c;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background: #0b5ed7; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ramsha Zahid</h1>
+    <p>Web Developer | Graphic Designer | Social Media Ads Specialist</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Ramsha, a passionate Web Developer, Graphic Designer, and Social Media Ads Specialist. I create modern, responsive websites, eye-catching designs, and high-performing ad campaigns to help businesses grow online.</p>
+  </section>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Responsive, SEO-friendly websites built with modern technologies like HTML, CSS, JavaScript, PHP, and Laravel.</p>
+      </div>
+      <div class="card">
+        <h3>Graphic Design</h3>
+        <p>Logos, branding, social media posts, flyers, and business cards that capture attention and reflect your brand identity.</p>
+      </div>
+      <div class="card">
+        <h3>Social Media Advertising</h3>
+        <p>Targeted ad campaigns on Facebook, Instagram, and Google to increase reach, engagement, and conversions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in working together? Let’s connect!</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Ramsha Zahid | Portfolio Website</p>
+  </footer>
+</body>
+</html>
